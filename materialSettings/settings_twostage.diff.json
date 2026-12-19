@@ -94,6 +94,17 @@
       "metadataPath": "ctb.bottomRetractSpeed2MmMin"
     },
     {
+      "key": "bottomRetractHeight2Mm",
+      "label": "Burn-In Retract Distance 2 (mm)",
+      "kind": "number",
+      "defaultValue": 0,
+      "min": 0,
+      "max": 50,
+      "step": 0.01,
+      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 8 },
+      "metadataPath": "ctb.bottomRetractHeight2Mm"
+    },
+    {
       "key": "liftDistanceMm",
       "defaultValue": 1,
       "tag": "Slow",
@@ -154,6 +165,27 @@
       "step": 1,
       "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 41 },
       "metadataPath": "ctb.retractSpeed2MmMin"
+    },
+    {
+      "key": "retractDistanceMm",
+      "defaultValue": 0,
+      "min": 0,
+      "max": 50,
+      "step": 0.01,
+      "splitWithKey": "retractDistance2Mm",
+      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 8 },
+      "metadataPath": "ctb.retractDistanceMm"
+    },
+    {
+      "key": "retractDistance2Mm",
+      "label": "Retract Distance 2 (mm)",
+      "kind": "number",
+      "defaultValue": 0,
+      "min": 0,
+      "max": 50,
+      "step": 0.01,
+      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 8 },
+      "metadataPath": "ctb.retractDistance2Mm"
     }
   ]
 }
