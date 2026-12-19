@@ -77,7 +77,7 @@
       "tag": "Fast",
       "color": "#22c55e",
       "splitWithKey": "bottomRetractSpeed2MmMin",
-      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 7 },
+      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 8 },
       "metadataPath": "ctb.bottomRetractSpeedMmMin"
     },
     {
@@ -90,7 +90,7 @@
       "min": 0,
       "max": 100000,
       "step": 1,
-      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 7 },
+      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 8 },
       "metadataPath": "ctb.bottomRetractSpeed2MmMin"
     },
     {
@@ -101,7 +101,7 @@
       "min": 0,
       "max": 50,
       "step": 0.01,
-      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 8 },
+      "placement": { "tabId": "twostage", "sectionId": "twostage-burn-in-motion", "cardId": "twostage-burn-in-settings", "order": 7 },
       "metadataPath": "ctb.bottomRetractHeight2Mm"
     },
     {
@@ -151,7 +151,7 @@
       "tag": "Fast",
       "color": "#22c55e",
       "splitWithKey": "retractSpeed2MmMin",
-      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 7 }
+      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 8 }
     },
     {
       "key": "retractSpeed2MmMin",
@@ -163,7 +163,7 @@
       "min": 0,
       "max": 100000,
       "step": 1,
-      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 41 },
+      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 8 },
       "metadataPath": "ctb.retractSpeed2MmMin"
     },
     {
@@ -173,7 +173,7 @@
       "max": 50,
       "step": 0.01,
       "splitWithKey": "retractDistance2Mm",
-      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 8 },
+      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 7 },
       "metadataPath": "ctb.retractDistanceMm"
     },
     {
@@ -184,7 +184,7 @@
       "min": 0,
       "max": 50,
       "step": 0.01,
-      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 8 },
+      "placement": { "tabId": "twostage", "sectionId": "twostage-motion", "cardId": "twostage-settings", "order": 7 },
       "metadataPath": "ctb.retractDistance2Mm"
     }
   ]
